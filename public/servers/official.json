@@ -380,5 +380,16 @@
       "IMAGE_STORAGE_DIRECTORY": "{{directory@string::Your Local Path to Save Images (if needed)}}"
     },
     "homepage": "https://github.com/IDEA-Research/DINO-X-MCP"
+  },
+  {
+    "name": "Taskade",
+    "key": "taskade",
+    "description": "Official Taskade MCP server. Work with the projects, tasks, AI agents and automations of your Taskade workspace.",
+    "command": "npx",
+    "args": ["-y", "@taskade/mcp-server"],
+    "env": {
+      "TASKADE_API_KEY": "{{apiKey@string::Your Taskade personal access token from https://www.taskade.com/settings/api}}"
+    },
+    "homepage": "https://github.com/taskade/mcp"
   }
 ]
